@@ -1,0 +1,19 @@
+# Core ML libraries
+# tensorflow==2.10.*
+tensorflow==2.16.1
+keras
+keras_preprocessing
+pandas
+# numpy==1.26.4
+numpy
+joblib
+PyYAML
+pillow
+# opencv-python
+opencv-python-headless
+matplotlib
+
+# FastAPI + server
+fastapi
+uvicorn[standard]
+python-multipart
